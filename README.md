@@ -1,10 +1,10 @@
 <table>
 <tr>
 
-<td valign="top">
+<td width="52%" valign="top">
 
 ```text
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀.:::::::::::::::::::::::::-:::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+.:::::::::::::::::::::::::-:::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
 ...:::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
 .....:::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
 ......::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
@@ -81,70 +81,76 @@
 ####++*****######%%%%#########*****+=---+=------------+%%%%#######################%%%%%%%%%##**#####
 ####******#######%%%###*#####**+++++++==------------==*%%%%%%%%%%##################%%%%%%%%%#####%##
 #############################***++===-======-----====+#%%%%%%%%%%%##############%%%%%%%%%%%%###**###
-############################****+++++=====-----------=#%%%%%%%%%%%#################%%###############⠀⠀⠀
+############################****+++++=====-----------=#%%%%%%%%%%%#################%%###############
 ```
 
 </td>
 
-<td valign="top">
+<td width="48%" valign="top">
 
 ```text
 comfort@github
-──────────────────────────────────────────────────────────
+────────────────────────────────────────────
 
-OS:             Windows 11 | Ubuntu
-Role:           IS Analyst
-Company:        HC Heat Exchangers
-Business:       Founder @ WebTank Solutions
-Location:       Pretoria, South Africa
+OS          Windows 11 + Ubuntu
+Role        IS Analyst
+Company     HC Heat Exchangers
+Business    Founder • WebTank Solutions
+Location    Pretoria, South Africa
 
-Languages.Programming:
-                JavaScript, TypeScript
-                Python, PHP
-                C#, SQL
+────────────────────────────────────────────
+Languages
+────────────────────────────────────────────
 
-Languages.Web:
-                HTML, CSS
-                React
-                Next.js
-                Tailwind CSS
+Programming
+  JavaScript
+  TypeScript
+  Python
+  PHP
+  C#
+  SQL
 
-Backend:
-                Node.js
-                Express
-                Flask
-                FastAPI
+Web
+  HTML5
+  CSS3
+  React
+  Next.js
+  Tailwind CSS
 
-Databases:
-                SQL Server
-                MySQL
-                MongoDB
+Backend
+  Node.js
+  Express
+  Flask
+  FastAPI
 
-DevOps:
-                Docker
-                PM2
-                Nginx
-                GitHub Actions
+Databases
+  SQL Server
+  MySQL
+  MongoDB
 
-Current Projects:
-                ERP Integrations
-                AI Lead Finder
-                OCR Systems
-                Business Websites
+DevOps
+  Docker
+  PM2
+  Nginx
+  GitHub Actions
 
-Website:
-                https://webtank.co.za
+────────────────────────────────────────────
+Currently Building
+────────────────────────────────────────────
 
-Email:
-                business@webtank.co.za
+• ERP Integrations
+• AI Lead Finder
+• OCR Archive System
+• Business Websites
+• AI Automation
 
-GitHub Stats
-──────────────────────────────────────────────────────────
+────────────────────────────────────────────
+Contact
+────────────────────────────────────────────
 
-Repos:          --
-Followers:      --
-Stars:          --
-Commits:        --
+🌐  webtank.co.za
+📧  business@webtank.co.za
+📍  Pretoria, South Africa
 ```
 
 </td>
